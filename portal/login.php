@@ -14,7 +14,8 @@ if ( is_user_logged_in() && current_user_can( 'student' ) ) {
 
 $error = '';
 if ( 'POST' === $_SERVER['REQUEST_METHOD'] && ! wp_verify_nonce( $_POST['h212_login_nonce'] ?? '', 'h212_login' ) ) {
-	$error = 'DEBUG: nonce check failed (this points to page caching serving a stale form).';
+	// Usually a stale cached form. Show a plain message (the details are not for students).
+	$error = t( 'login.error_expired' );
 }
 if ( 'POST' === $_SERVER['REQUEST_METHOD'] && wp_verify_nonce( $_POST['h212_login_nonce'] ?? '', 'h212_login' ) ) {
 	$creds = array(

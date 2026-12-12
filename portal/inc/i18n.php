@@ -51,6 +51,7 @@ $GLOBALS['h212_strings'] = array(
 	'login.password_ph'   => array( 'en' => 'Enter your password',                       'ja' => 'パスワードを入力してください' ),
 	'login.button'        => array( 'en' => 'Log in',                                    'ja' => 'ログイン' ),
 	'login.error_generic' => array( 'en' => 'Incorrect username or password.',           'ja' => 'ユーザー名またはパスワードが正しくありません。' ),
+	'login.error_expired' => array( 'en' => 'This page expired. Please try again.',     'ja' => 'ページの有効期限が切れました。もう一度お試しください。' ),
 	'login.error_role'    => array( 'en' => 'This account is not set up as a student account.', 'ja' => 'このアカウントは生徒用に設定されていません。' ),
 
 	// Dashboard
